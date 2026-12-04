@@ -3,7 +3,7 @@ name: poc-pipeline
 on:
   push:
     branches:
-      - 'feature/*'
+      - 'lab/*'
 
 jobs:
   build-test-analyze:
