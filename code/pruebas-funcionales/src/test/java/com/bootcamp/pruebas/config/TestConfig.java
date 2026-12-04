@@ -6,7 +6,7 @@ package com.bootcamp.pruebas.config;
  */
 public final class TestConfig {
 
-    public static final String BASE_URL = System.getProperty("base.url", "https://127.0.0.1");
+    public static final String BASE_URL = System.getProperty("base.url", "https://184.196.198.11");
 
 // URL http:// usada solo por la prueba de redirección (derivada de BASE_URL)
 public static final String HTTP_URL = System.getProperty("http.url", BASE_URL.replaceFirst("^https://", "http://"));

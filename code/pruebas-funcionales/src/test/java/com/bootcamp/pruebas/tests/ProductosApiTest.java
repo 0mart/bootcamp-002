@@ -26,6 +26,7 @@ import static org.junit.jupiter.api.Assumptions.assumeTrue;
  *   producto 1 -> Laptop Pro 14, 25000.00, 10% de descuento, stock 15
  *   producto 2 -> Mouse Inalambrico, 450.00, 25% de descuento
  *   producto 3 -> Teclado Mecanico, 1800.00, sin descuento, stock 40
+ *   No se logró conectar al servidor, de manera local se obtiene un mensaje generico
  */
 @DisplayName("API Productos: GET /api/v1/products/{id}")
 class ProductosApiTest extends BaseApiTest {
