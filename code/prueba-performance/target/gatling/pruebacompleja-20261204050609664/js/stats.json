@@ -1,0 +1,251 @@
+{
+  "type": "GROUP",
+"name": "All Requests",
+"path": "",
+"pathFormatted": "group_missing-name--1146707516",
+"stats": {
+    "name": "All Requests",
+    "numberOfRequests": {
+        "total": 60,
+        "ok": 0,
+        "ko": 60
+    },
+    "minResponseTime": {
+        "total": 10001,
+        "ok": 0,
+        "ko": 10001
+    },
+    "maxResponseTime": {
+        "total": 10005,
+        "ok": 0,
+        "ko": 10005
+    },
+    "meanResponseTime": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "standardDeviation": {
+        "total": 1,
+        "ok": 0,
+        "ko": 1
+    },
+    "percentiles1": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "percentiles2": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "percentiles3": {
+        "total": 10004,
+        "ok": 0,
+        "ko": 10004
+    },
+    "percentiles4": {
+        "total": 10004,
+        "ok": 0,
+        "ko": 10004
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 60,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 1.935483870967742,
+        "ok": 0,
+        "ko": 1.935483870967742
+    }
+},
+"contents": {
+"req_1--login-en-aut-1926864324": {
+        "type": "REQUEST",
+        "name": "1. Login en Authelia",
+"path": "1. Login en Authelia",
+"pathFormatted": "req_1--login-en-aut-1926864324",
+"stats": {
+    "name": "1. Login en Authelia",
+    "numberOfRequests": {
+        "total": 30,
+        "ok": 0,
+        "ko": 30
+    },
+    "minResponseTime": {
+        "total": 10002,
+        "ok": 0,
+        "ko": 10002
+    },
+    "maxResponseTime": {
+        "total": 10005,
+        "ok": 0,
+        "ko": 10005
+    },
+    "meanResponseTime": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "standardDeviation": {
+        "total": 1,
+        "ok": 0,
+        "ko": 1
+    },
+    "percentiles1": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "percentiles2": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "percentiles3": {
+        "total": 10004,
+        "ok": 0,
+        "ko": 10004
+    },
+    "percentiles4": {
+        "total": 10005,
+        "ok": 0,
+        "ko": 10005
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 30,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 0.967741935483871,
+        "ok": 0,
+        "ko": 0.967741935483871
+    }
+}
+    },"req_2--get--api-v1---1674695068": {
+        "type": "REQUEST",
+        "name": "2. GET /api/v1/products/1",
+"path": "2. GET /api/v1/products/1",
+"pathFormatted": "req_2--get--api-v1---1674695068",
+"stats": {
+    "name": "2. GET /api/v1/products/1",
+    "numberOfRequests": {
+        "total": 30,
+        "ok": 0,
+        "ko": 30
+    },
+    "minResponseTime": {
+        "total": 10001,
+        "ok": 0,
+        "ko": 10001
+    },
+    "maxResponseTime": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "meanResponseTime": {
+        "total": 10002,
+        "ok": 0,
+        "ko": 10002
+    },
+    "standardDeviation": {
+        "total": 1,
+        "ok": 0,
+        "ko": 1
+    },
+    "percentiles1": {
+        "total": 10002,
+        "ok": 0,
+        "ko": 10002
+    },
+    "percentiles2": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "percentiles3": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "percentiles4": {
+        "total": 10003,
+        "ok": 0,
+        "ko": 10003
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "htmlName": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms <= t < 1200 ms",
+    "htmlName": "t >= 800 ms <br> t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t >= 1200 ms",
+    "htmlName": "t >= 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group4": {
+    "name": "failed",
+    "htmlName": "failed",
+    "count": 30,
+    "percentage": 100
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 0.967741935483871,
+        "ok": 0,
+        "ko": 0.967741935483871
+    }
+}
+    }
+}
+
+}
