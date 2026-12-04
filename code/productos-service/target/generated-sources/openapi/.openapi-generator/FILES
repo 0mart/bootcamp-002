@@ -17,8 +17,11 @@ pom.xml
 settings.gradle
 src/main/AndroidManifest.xml
 src/main/java/com/bootcamp/productos/client/catalog/ApiClient.java
+src/main/java/com/bootcamp/productos/client/catalog/BaseApi.java
 src/main/java/com/bootcamp/productos/client/catalog/JavaTimeFormatter.java
 src/main/java/com/bootcamp/productos/client/catalog/RFC3339DateFormat.java
+src/main/java/com/bootcamp/productos/client/catalog/RFC3339InstantDeserializer.java
+src/main/java/com/bootcamp/productos/client/catalog/RFC3339JavaTimeModule.java
 src/main/java/com/bootcamp/productos/client/catalog/ServerConfiguration.java
 src/main/java/com/bootcamp/productos/client/catalog/ServerVariable.java
 src/main/java/com/bootcamp/productos/client/catalog/api/DefaultApi.java

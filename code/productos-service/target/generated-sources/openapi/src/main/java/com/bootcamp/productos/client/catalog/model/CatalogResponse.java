@@ -22,6 +22,7 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import com.fasterxml.jackson.annotation.JsonTypeName;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 /**
  * CatalogResponse
@@ -32,35 +33,39 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
   CatalogResponse.JSON_PROPERTY_BASE_PRICE,
   CatalogResponse.JSON_PROPERTY_STOCK
 })
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T20:43:12.005161445-06:00[America/Chicago]")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T21:32:50.351202170-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
 public class CatalogResponse {
   public static final String JSON_PROPERTY_PRODUCT_ID = "productId";
+  @jakarta.annotation.Nullable
   private Long productId;
 
   public static final String JSON_PROPERTY_NAME = "name";
+  @jakarta.annotation.Nullable
   private String name;
 
   public static final String JSON_PROPERTY_BASE_PRICE = "basePrice";
+  @jakarta.annotation.Nullable
   private Double basePrice;
 
   public static final String JSON_PROPERTY_STOCK = "stock";
+  @jakarta.annotation.Nullable
   private Integer stock;
 
   public CatalogResponse() {
   }
 
-  public CatalogResponse productId(Long productId) {
+  public CatalogResponse productId(@jakarta.annotation.Nullable Long productId) {
     
     this.productId = productId;
     return this;
   }
 
-   /**
+  /**
    * Get productId
    * @return productId
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_PRODUCT_ID)
+  @JsonProperty(value = JSON_PROPERTY_PRODUCT_ID, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public Long getProductId() {
@@ -68,25 +73,24 @@ public class CatalogResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_PRODUCT_ID)
+  @JsonProperty(value = JSON_PROPERTY_PRODUCT_ID, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setProductId(Long productId) {
+  public void setProductId(@jakarta.annotation.Nullable Long productId) {
     this.productId = productId;
   }
 
-
-  public CatalogResponse name(String name) {
+  public CatalogResponse name(@jakarta.annotation.Nullable String name) {
     
     this.name = name;
     return this;
   }
 
-   /**
+  /**
    * Get name
    * @return name
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_NAME)
+  @JsonProperty(value = JSON_PROPERTY_NAME, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public String getName() {
@@ -94,25 +98,24 @@ public class CatalogResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_NAME)
+  @JsonProperty(value = JSON_PROPERTY_NAME, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setName(String name) {
+  public void setName(@jakarta.annotation.Nullable String name) {
     this.name = name;
   }
 
-
-  public CatalogResponse basePrice(Double basePrice) {
+  public CatalogResponse basePrice(@jakarta.annotation.Nullable Double basePrice) {
     
     this.basePrice = basePrice;
     return this;
   }
 
-   /**
+  /**
    * Get basePrice
    * @return basePrice
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_BASE_PRICE)
+  @JsonProperty(value = JSON_PROPERTY_BASE_PRICE, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public Double getBasePrice() {
@@ -120,25 +123,24 @@ public class CatalogResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_BASE_PRICE)
+  @JsonProperty(value = JSON_PROPERTY_BASE_PRICE, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setBasePrice(Double basePrice) {
+  public void setBasePrice(@jakarta.annotation.Nullable Double basePrice) {
     this.basePrice = basePrice;
   }
 
-
-  public CatalogResponse stock(Integer stock) {
+  public CatalogResponse stock(@jakarta.annotation.Nullable Integer stock) {
     
     this.stock = stock;
     return this;
   }
 
-   /**
+  /**
    * Get stock
    * @return stock
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_STOCK)
+  @JsonProperty(value = JSON_PROPERTY_STOCK, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public Integer getStock() {
@@ -146,11 +148,12 @@ public class CatalogResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_STOCK)
+  @JsonProperty(value = JSON_PROPERTY_STOCK, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setStock(Integer stock) {
+  public void setStock(@jakarta.annotation.Nullable Integer stock) {
     this.stock = stock;
   }
+
 
   @Override
   public boolean equals(Object o) {
@@ -189,10 +192,7 @@ public class CatalogResponse {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 }

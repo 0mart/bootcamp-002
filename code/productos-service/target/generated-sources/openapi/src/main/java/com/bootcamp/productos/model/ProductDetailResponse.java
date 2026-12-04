@@ -1,39 +1,37 @@
 package com.bootcamp.productos.model;
 
-import java.net.URI;
-import java.util.Objects;
-import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
-import org.openapitools.jackson.nullable.JsonNullable;
-import java.time.OffsetDateTime;
+import com.fasterxml.jackson.annotation.JsonProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
+import jakarta.annotation.Generated;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;
-import io.swagger.v3.oas.annotations.media.Schema;
-
-
+import java.net.URI;
+import java.time.OffsetDateTime;
 import java.util.*;
-import jakarta.annotation.Generated;
+import java.util.Objects;
+import org.springframework.lang.Nullable;
 
 /**
  * ProductDetailResponse
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-03T20:43:11.368481110-06:00[America/Chicago]")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-03T21:32:49.515836615-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
 public class ProductDetailResponse {
 
-  private Long id;
+  private @Nullable Long id;
 
-  private String name;
+  private @Nullable String name;
 
-  private Double basePrice;
+  private @Nullable Double basePrice;
 
-  private Double discountPercentage;
+  private @Nullable Double discountPercentage;
 
-  private Double finalPrice;
+  private @Nullable Double finalPrice;
 
-  private Integer stock;
+  private @Nullable Integer stock;
 
-  public ProductDetailResponse id(Long id) {
+  public ProductDetailResponse id(@Nullable Long id) {
     this.id = id;
     return this;
   }
@@ -41,19 +39,20 @@ public class ProductDetailResponse {
   /**
    * Get id
    * @return id
-  */
+   */
   
   @Schema(name = "id", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
   @JsonProperty("id")
-  public Long getId() {
+  public @Nullable Long getId() {
     return id;
   }
 
-  public void setId(Long id) {
+  @JsonProperty("id")
+  public void setId(@Nullable Long id) {
     this.id = id;
   }
 
-  public ProductDetailResponse name(String name) {
+  public ProductDetailResponse name(@Nullable String name) {
     this.name = name;
     return this;
   }
@@ -61,19 +60,20 @@ public class ProductDetailResponse {
   /**
    * Get name
    * @return name
-  */
+   */
   
   @Schema(name = "name", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
   @JsonProperty("name")
-  public String getName() {
+  public @Nullable String getName() {
     return name;
   }
 
-  public void setName(String name) {
+  @JsonProperty("name")
+  public void setName(@Nullable String name) {
     this.name = name;
   }
 
-  public ProductDetailResponse basePrice(Double basePrice) {
+  public ProductDetailResponse basePrice(@Nullable Double basePrice) {
     this.basePrice = basePrice;
     return this;
   }
@@ -81,19 +81,20 @@ public class ProductDetailResponse {
   /**
    * Get basePrice
    * @return basePrice
-  */
+   */
   
   @Schema(name = "basePrice", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
   @JsonProperty("basePrice")
-  public Double getBasePrice() {
+  public @Nullable Double getBasePrice() {
     return basePrice;
   }
 
-  public void setBasePrice(Double basePrice) {
+  @JsonProperty("basePrice")
+  public void setBasePrice(@Nullable Double basePrice) {
     this.basePrice = basePrice;
   }
 
-  public ProductDetailResponse discountPercentage(Double discountPercentage) {
+  public ProductDetailResponse discountPercentage(@Nullable Double discountPercentage) {
     this.discountPercentage = discountPercentage;
     return this;
   }
@@ -101,19 +102,20 @@ public class ProductDetailResponse {
   /**
    * Get discountPercentage
    * @return discountPercentage
-  */
+   */
   
   @Schema(name = "discountPercentage", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
   @JsonProperty("discountPercentage")
-  public Double getDiscountPercentage() {
+  public @Nullable Double getDiscountPercentage() {
     return discountPercentage;
   }
 
-  public void setDiscountPercentage(Double discountPercentage) {
+  @JsonProperty("discountPercentage")
+  public void setDiscountPercentage(@Nullable Double discountPercentage) {
     this.discountPercentage = discountPercentage;
   }
 
-  public ProductDetailResponse finalPrice(Double finalPrice) {
+  public ProductDetailResponse finalPrice(@Nullable Double finalPrice) {
     this.finalPrice = finalPrice;
     return this;
   }
@@ -121,19 +123,20 @@ public class ProductDetailResponse {
   /**
    * Get finalPrice
    * @return finalPrice
-  */
+   */
   
   @Schema(name = "finalPrice", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
   @JsonProperty("finalPrice")
-  public Double getFinalPrice() {
+  public @Nullable Double getFinalPrice() {
     return finalPrice;
   }
 
-  public void setFinalPrice(Double finalPrice) {
+  @JsonProperty("finalPrice")
+  public void setFinalPrice(@Nullable Double finalPrice) {
     this.finalPrice = finalPrice;
   }
 
-  public ProductDetailResponse stock(Integer stock) {
+  public ProductDetailResponse stock(@Nullable Integer stock) {
     this.stock = stock;
     return this;
   }
@@ -141,15 +144,16 @@ public class ProductDetailResponse {
   /**
    * Get stock
    * @return stock
-  */
+   */
   
   @Schema(name = "stock", requiredMode = Schema.RequiredMode.NOT_REQUIRED)
   @JsonProperty("stock")
-  public Integer getStock() {
+  public @Nullable Integer getStock() {
     return stock;
   }
 
-  public void setStock(Integer stock) {
+  @JsonProperty("stock")
+  public void setStock(@Nullable Integer stock) {
     this.stock = stock;
   }
 
@@ -193,11 +197,8 @@ public class ProductDetailResponse {
    * Convert the given object to string with each line indented by 4 spaces
    * (except the first line).
    */
-  private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+  private String toIndentedString(@Nullable Object o) {
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 }
 
