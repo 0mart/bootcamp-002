@@ -1,0 +1,47 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+productos-service,com.bootcamp.productos.client.catalog.api,DefaultApi,159,0,2,0,32,0,6,0,5,0
+productos-service,com.bootcamp.productos.client.catalog.api,DefaultApi.new ParameterizedTypeReference() {...},6,0,0,0,1,0,1,0,1,0
+productos-service,com.bootcamp.productos.model,ProductDetailResponse,257,0,20,0,54,0,33,0,23,0
+productos-service,com.bootcamp.productos.model,Producto,16,0,0,0,7,0,3,0,3,0
+productos-service,com.bootcamp.productos.helper,IvaHelper,10,21,2,2,2,6,2,2,0,2
+productos-service,com.bootcamp.productos.controller,ProductController,42,0,0,0,14,0,3,0,3,0
+productos-service,com.bootcamp.productos.client.catalog.model,CatalogResponse,189,0,16,0,41,0,25,0,17,0
+productos-service,com.bootcamp.productos.client.discount,ServerVariable,15,0,0,0,6,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.discount,ApiClient.ApiClientHttpRequestInterceptor,188,0,10,0,37,0,11,0,6,0
+productos-service,com.bootcamp.productos.client.discount,ServerConfiguration,78,0,10,0,18,0,8,0,3,0
+productos-service,com.bootcamp.productos.client.discount,BaseApi.new ParameterizedTypeReference() {...},6,0,0,0,1,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.discount,BaseApi.new ParameterizedTypeReference() {...},6,0,0,0,1,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.discount,JavaTimeFormatter,29,0,0,0,9,0,5,0,5,0
+productos-service,com.bootcamp.productos.client.discount,RFC3339JavaTimeModule,23,0,0,0,7,0,2,0,2,0
+productos-service,com.bootcamp.productos.client.discount,RFC3339InstantDeserializer,130,0,4,0,18,0,12,0,10,0
+productos-service,com.bootcamp.productos.client.discount,BaseApi,46,0,0,0,11,0,7,0,7,0
+productos-service,com.bootcamp.productos.client.discount,ApiClient.CollectionFormat,51,0,0,0,6,0,3,0,3,0
+productos-service,com.bootcamp.productos.client.discount,ApiClient,1014,0,134,0,239,0,105,0,38,0
+productos-service,com.bootcamp.productos.client.discount,RFC3339DateFormat,50,0,0,0,12,0,6,0,6,0
+productos-service,com.bootcamp.productos.client.discount.model,DiscountResponse,155,0,14,0,34,0,21,0,14,0
+productos-service,com.bootcamp.productos,ProductosApplication,8,0,0,0,3,0,2,0,2,0
+productos-service,com.bootcamp.productos.client.discount.api,DefaultApi.new ParameterizedTypeReference() {...},6,0,0,0,1,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.discount.api,DefaultApi,159,0,2,0,32,0,6,0,5,0
+productos-service,com.bootcamp.productos.config,ClientConfig,36,0,0,0,8,0,4,0,4,0
+productos-service,com.bootcamp,App,7,0,0,0,3,0,2,0,2,0
+productos-service,com.bootcamp.productos.client.catalog.auth,ApiKeyAuth,79,0,10,0,24,0,13,0,8,0
+productos-service,com.bootcamp.productos.client.catalog.auth,HttpBasicAuth,50,0,8,0,12,0,10,0,6,0
+productos-service,com.bootcamp.productos.client.catalog.auth,HttpBearerAuth,57,0,6,0,14,0,10,0,7,0
+productos-service,com.bootcamp.productos.api,ApiApi,38,0,4,0,10,0,5,0,3,0
+productos-service,com.bootcamp.productos.api,ApiUtil,29,0,2,0,10,0,3,0,2,0
+productos-service,com.bootcamp.productos.service,ProductService,109,0,4,0,30,0,5,0,3,0
+productos-service,com.bootcamp.productos.client.catalog,ApiClient,1014,0,134,0,239,0,105,0,38,0
+productos-service,com.bootcamp.productos.client.catalog,JavaTimeFormatter,29,0,0,0,9,0,5,0,5,0
+productos-service,com.bootcamp.productos.client.catalog,RFC3339JavaTimeModule,23,0,0,0,7,0,2,0,2,0
+productos-service,com.bootcamp.productos.client.catalog,RFC3339InstantDeserializer,130,0,4,0,18,0,12,0,10,0
+productos-service,com.bootcamp.productos.client.catalog,ApiClient.CollectionFormat,51,0,0,0,6,0,3,0,3,0
+productos-service,com.bootcamp.productos.client.catalog,ServerVariable,15,0,0,0,6,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.catalog,ServerConfiguration,78,0,10,0,18,0,8,0,3,0
+productos-service,com.bootcamp.productos.client.catalog,RFC3339DateFormat,50,0,0,0,12,0,6,0,6,0
+productos-service,com.bootcamp.productos.client.catalog,BaseApi,46,0,0,0,11,0,7,0,7,0
+productos-service,com.bootcamp.productos.client.catalog,ApiClient.ApiClientHttpRequestInterceptor,188,0,10,0,37,0,11,0,6,0
+productos-service,com.bootcamp.productos.client.catalog,BaseApi.new ParameterizedTypeReference() {...},6,0,0,0,1,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.catalog,BaseApi.new ParameterizedTypeReference() {...},6,0,0,0,1,0,1,0,1,0
+productos-service,com.bootcamp.productos.client.discount.auth,HttpBearerAuth,57,0,6,0,14,0,10,0,7,0
+productos-service,com.bootcamp.productos.client.discount.auth,HttpBasicAuth,50,0,8,0,12,0,10,0,6,0
+productos-service,com.bootcamp.productos.client.discount.auth,ApiKeyAuth,79,0,10,0,24,0,13,0,8,0

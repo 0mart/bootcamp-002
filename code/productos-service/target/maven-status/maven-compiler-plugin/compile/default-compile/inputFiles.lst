@@ -2,6 +2,8 @@
 /home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/src/main/java/com/bootcamp/productos/ProductosApplication.java
 /home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/src/main/java/com/bootcamp/productos/config/ClientConfig.java
 /home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/src/main/java/com/bootcamp/productos/controller/ProductController.java
+/home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/src/main/java/com/bootcamp/productos/helper/IvaHelper.java
+/home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/src/main/java/com/bootcamp/productos/model/Producto.java
 /home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/src/main/java/com/bootcamp/productos/service/ProductService.java
 /home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/target/generated-sources/openapi/src/main/java/com/bootcamp/productos/api/ApiApi.java
 /home/balu386/Documents/Cursos/github/bootcamp/bootcamp-002/code/productos-service/target/generated-sources/openapi/src/main/java/com/bootcamp/productos/api/ApiUtil.java

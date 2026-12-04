@@ -28,9 +28,11 @@ com/bootcamp/productos/api/ApiUtil.class
 com/bootcamp/productos/client/catalog/ServerConfiguration.class
 com/bootcamp/App.class
 com/bootcamp/productos/client/catalog/auth/ApiKeyAuth.class
+com/bootcamp/productos/model/Producto.class
 com/bootcamp/productos/client/catalog/ApiClient.class
 com/bootcamp/productos/client/catalog/ServerVariable.class
 com/bootcamp/productos/client/discount/RFC3339JavaTimeModule.class
+com/bootcamp/productos/helper/IvaHelper.class
 com/bootcamp/productos/client/catalog/ApiClient$ApiClientHttpRequestInterceptor.class
 com/bootcamp/productos/client/catalog/BaseApi$2.class
 com/bootcamp/productos/model/ProductDetailResponse.class
