@@ -22,6 +22,7 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import com.fasterxml.jackson.annotation.JsonTypeName;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 /**
  * DiscountResponse
@@ -31,32 +32,35 @@ import com.fasterxml.jackson.annotation.JsonTypeName;
   DiscountResponse.JSON_PROPERTY_PERCENTAGE,
   DiscountResponse.JSON_PROPERTY_DESCRIPTION
 })
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T20:43:11.837070060-06:00[America/Chicago]")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T21:32:50.074771375-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
 public class DiscountResponse {
   public static final String JSON_PROPERTY_PRODUCT_ID = "productId";
+  @jakarta.annotation.Nullable
   private Long productId;
 
   public static final String JSON_PROPERTY_PERCENTAGE = "percentage";
+  @jakarta.annotation.Nullable
   private Double percentage;
 
   public static final String JSON_PROPERTY_DESCRIPTION = "description";
+  @jakarta.annotation.Nullable
   private String description;
 
   public DiscountResponse() {
   }
 
-  public DiscountResponse productId(Long productId) {
+  public DiscountResponse productId(@jakarta.annotation.Nullable Long productId) {
     
     this.productId = productId;
     return this;
   }
 
-   /**
+  /**
    * Get productId
    * @return productId
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_PRODUCT_ID)
+  @JsonProperty(value = JSON_PROPERTY_PRODUCT_ID, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public Long getProductId() {
@@ -64,25 +68,24 @@ public class DiscountResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_PRODUCT_ID)
+  @JsonProperty(value = JSON_PROPERTY_PRODUCT_ID, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setProductId(Long productId) {
+  public void setProductId(@jakarta.annotation.Nullable Long productId) {
     this.productId = productId;
   }
 
-
-  public DiscountResponse percentage(Double percentage) {
+  public DiscountResponse percentage(@jakarta.annotation.Nullable Double percentage) {
     
     this.percentage = percentage;
     return this;
   }
 
-   /**
+  /**
    * Get percentage
    * @return percentage
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_PERCENTAGE)
+  @JsonProperty(value = JSON_PROPERTY_PERCENTAGE, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public Double getPercentage() {
@@ -90,25 +93,24 @@ public class DiscountResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_PERCENTAGE)
+  @JsonProperty(value = JSON_PROPERTY_PERCENTAGE, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setPercentage(Double percentage) {
+  public void setPercentage(@jakarta.annotation.Nullable Double percentage) {
     this.percentage = percentage;
   }
 
-
-  public DiscountResponse description(String description) {
+  public DiscountResponse description(@jakarta.annotation.Nullable String description) {
     
     this.description = description;
     return this;
   }
 
-   /**
+  /**
    * Get description
    * @return description
-  **/
+   */
   @jakarta.annotation.Nullable
-  @JsonProperty(JSON_PROPERTY_DESCRIPTION)
+  @JsonProperty(value = JSON_PROPERTY_DESCRIPTION, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
   public String getDescription() {
@@ -116,11 +118,12 @@ public class DiscountResponse {
   }
 
 
-  @JsonProperty(JSON_PROPERTY_DESCRIPTION)
+  @JsonProperty(value = JSON_PROPERTY_DESCRIPTION, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-  public void setDescription(String description) {
+  public void setDescription(@jakarta.annotation.Nullable String description) {
     this.description = description;
   }
+
 
   @Override
   public boolean equals(Object o) {
@@ -157,10 +160,7 @@ public class DiscountResponse {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 }

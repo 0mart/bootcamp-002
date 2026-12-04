@@ -18,21 +18,21 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
-import org.junit.Assert;
-import org.junit.Ignore;
-import org.junit.Test;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Disabled;
+import org.junit.jupiter.api.Test;
 
 /**
  * Model tests for CatalogResponse
  */
-public class CatalogResponseTest {
+class CatalogResponseTest {
     private final CatalogResponse model = new CatalogResponse();
 
     /**
      * Model tests for CatalogResponse
      */
     @Test
-    public void testCatalogResponse() {
+    void testCatalogResponse() {
         // TODO: test CatalogResponse
     }
 
@@ -40,7 +40,7 @@ public class CatalogResponseTest {
      * Test the property 'productId'
      */
     @Test
-    public void productIdTest() {
+    void productIdTest() {
         // TODO: test productId
     }
 
@@ -48,7 +48,7 @@ public class CatalogResponseTest {
      * Test the property 'name'
      */
     @Test
-    public void nameTest() {
+    void nameTest() {
         // TODO: test name
     }
 
@@ -56,7 +56,7 @@ public class CatalogResponseTest {
      * Test the property 'basePrice'
      */
     @Test
-    public void basePriceTest() {
+    void basePriceTest() {
         // TODO: test basePrice
     }
 
@@ -64,7 +64,7 @@ public class CatalogResponseTest {
      * Test the property 'stock'
      */
     @Test
-    public void stockTest() {
+    void stockTest() {
         // TODO: test stock
     }
 

@@ -4,7 +4,9 @@ API de Catálogo e Inventario
 
 - API version: 1.0.0
 
-- Build date: 2026-12-03T20:43:12.005161445-06:00[America/Chicago]
+- Build date: 2026-12-03T21:32:50.351202170-06:00[America/Chicago]
+
+- Generator version: 7.28.0
 
 Microservicio privado para gestionar el inventario de productos.
 
