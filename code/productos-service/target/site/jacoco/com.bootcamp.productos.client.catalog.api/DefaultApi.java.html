@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>DefaultApi.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">productos-service</a> &gt; <a href="index.source.html" class="el_package">com.bootcamp.productos.client.catalog.api</a> &gt; <span class="el_source">DefaultApi.java</span></div><h1>DefaultApi.java</h1><pre class="source lang-java linenums">package com.bootcamp.productos.client.catalog.api;
+
+import com.bootcamp.productos.client.catalog.ApiClient;
+import com.bootcamp.productos.client.catalog.BaseApi;
+
+import com.bootcamp.productos.client.catalog.model.CatalogResponse;
+
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.stream.Collectors;
+
+import org.springframework.util.LinkedMultiValueMap;
+import org.springframework.util.MultiValueMap;
+import org.springframework.web.client.RestClientException;
+import org.springframework.web.client.HttpClientErrorException;
+import org.springframework.core.ParameterizedTypeReference;
+import org.springframework.core.io.FileSystemResource;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.HttpMethod;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
+import org.springframework.http.ResponseEntity;
+
+@jakarta.annotation.Generated(value = &quot;org.openapitools.codegen.languages.JavaClientCodegen&quot;, date = &quot;2026-12-03T22:05:21.565812165-06:00[America/Chicago]&quot;, comments = &quot;Generator version: 7.28.0&quot;)
+public class DefaultApi extends BaseApi {
+
+    public DefaultApi() {
+<span class="nc" id="L31">        super(new ApiClient());</span>
+<span class="nc" id="L32">    }</span>
+
+    public DefaultApi(ApiClient apiClient) {
+<span class="nc" id="L35">        super(apiClient);</span>
+<span class="nc" id="L36">    }</span>
+
+    /**
+     * Obtener detalles e inventario de un producto
+     * 
+     * &lt;p&gt;&lt;b&gt;200&lt;/b&gt; - Producto encontrado en catálogo
+     * &lt;p&gt;&lt;b&gt;404&lt;/b&gt; - Producto no encontrado
+     * @param productId  (required)
+     * @return CatalogResponse
+     * @throws RestClientException if an error occurs while attempting to invoke the API
+     */
+    public CatalogResponse getCatalogByProductId(@jakarta.annotation.Nonnull Long productId) throws RestClientException {
+<span class="nc" id="L48">        return getCatalogByProductIdWithHttpInfo(productId).getBody();</span>
+    }
+
+    /**
+     * Obtener detalles e inventario de un producto
+     * 
+     * &lt;p&gt;&lt;b&gt;200&lt;/b&gt; - Producto encontrado en catálogo
+     * &lt;p&gt;&lt;b&gt;404&lt;/b&gt; - Producto no encontrado
+     * @param productId  (required)
+     * @return ResponseEntity&amp;lt;CatalogResponse&amp;gt;
+     * @throws RestClientException if an error occurs while attempting to invoke the API
+     */
+    public ResponseEntity&lt;CatalogResponse&gt; getCatalogByProductIdWithHttpInfo(@jakarta.annotation.Nonnull Long productId) throws RestClientException {
+        
+        // verify the required parameter 'productId' is set
+<span class="nc bnc" id="L63" title="All 2 branches missed.">        if (productId == null) {</span>
+<span class="nc" id="L64">            throw new HttpClientErrorException(HttpStatus.BAD_REQUEST, &quot;Missing the required parameter 'productId' when calling getCatalogByProductId&quot;);</span>
+        }
+        
+        // create path and map variables
+<span class="nc" id="L68">        final Map&lt;String, Object&gt; uriVariables = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L69">        uriVariables.put(&quot;productId&quot;, productId);</span>
+
+<span class="nc" id="L71">        final MultiValueMap&lt;String, String&gt; localVarQueryParams = new LinkedMultiValueMap&lt;&gt;();</span>
+<span class="nc" id="L72">        final HttpHeaders localVarHeaderParams = new HttpHeaders();</span>
+<span class="nc" id="L73">        final MultiValueMap&lt;String, String&gt; localVarCookieParams = new LinkedMultiValueMap&lt;&gt;();</span>
+<span class="nc" id="L74">        final MultiValueMap&lt;String, Object&gt; localVarFormParams = new LinkedMultiValueMap&lt;&gt;();</span>
+
+<span class="nc" id="L76">        final String[] localVarAccepts = { </span>
+            &quot;application/json&quot;
+         };
+<span class="nc" id="L79">        final List&lt;MediaType&gt; localVarAccept = apiClient.selectHeaderAccept(localVarAccepts);</span>
+<span class="nc" id="L80">        final String[] localVarContentTypes = {  };</span>
+<span class="nc" id="L81">        final MediaType localVarContentType = apiClient.selectHeaderContentType(localVarContentTypes);</span>
+
+<span class="nc" id="L83">        String[] localVarAuthNames = new String[] {  };</span>
+
+<span class="nc" id="L85">        ParameterizedTypeReference&lt;CatalogResponse&gt; localReturnType = new ParameterizedTypeReference&lt;&gt;() {};</span>
+<span class="nc" id="L86">        return apiClient.invokeAPI(&quot;/api/catalog/{productId}&quot;, HttpMethod.GET, uriVariables, localVarQueryParams, null, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAccept, localVarContentType, localVarAuthNames, localReturnType);</span>
+    }
+
+    @Override
+    public &lt;T&gt; ResponseEntity&lt;T&gt; invokeAPI(String url, HttpMethod method, Object request, ParameterizedTypeReference&lt;T&gt; returnType) throws RestClientException {
+<span class="nc" id="L91">        String localVarPath = url.replace(apiClient.getBasePath(), &quot;&quot;);</span>
+
+<span class="nc" id="L93">        final Map&lt;String, Object&gt; uriVariables = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L94">        final MultiValueMap&lt;String, String&gt; localVarQueryParams = new LinkedMultiValueMap&lt;&gt;();</span>
+<span class="nc" id="L95">        final HttpHeaders localVarHeaderParams = new HttpHeaders();</span>
+<span class="nc" id="L96">        final MultiValueMap&lt;String, String&gt; localVarCookieParams = new LinkedMultiValueMap&lt;&gt;();</span>
+<span class="nc" id="L97">        final MultiValueMap&lt;String, Object&gt; localVarFormParams = new LinkedMultiValueMap&lt;&gt;();</span>
+
+<span class="nc" id="L99">        final String[] localVarAccepts = { </span>
+            &quot;application/json&quot;
+         };
+<span class="nc" id="L102">        final List&lt;MediaType&gt; localVarAccept = apiClient.selectHeaderAccept(localVarAccepts);</span>
+<span class="nc" id="L103">        final String[] localVarContentTypes = {  };</span>
+<span class="nc" id="L104">        final MediaType localVarContentType = apiClient.selectHeaderContentType(localVarContentTypes);</span>
+
+<span class="nc" id="L106">        String[] localVarAuthNames = new String[] {  };</span>
+
+<span class="nc" id="L108">        return apiClient.invokeAPI(localVarPath, method, uriVariables, localVarQueryParams, request, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAccept, localVarContentType, localVarAuthNames, returnType);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

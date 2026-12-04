@@ -18,7 +18,7 @@ import java.util.HashSet;
 /**
  * Representing a Server Variable for server URL template substitution.
  */
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T21:32:50.351202170-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-03T22:05:21.565812165-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
 public class ServerVariable {
     public String description;
     public String defaultValue;

@@ -16,7 +16,7 @@ import org.springframework.lang.Nullable;
  * ProductDetailResponse
  */
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-03T21:32:49.515836615-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-03T22:05:20.804909330-06:00[America/Chicago]", comments = "Generator version: 7.28.0")
 public class ProductDetailResponse {
 
   private @Nullable Long id;
